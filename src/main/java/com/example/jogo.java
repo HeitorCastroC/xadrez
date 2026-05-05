@@ -18,26 +18,23 @@ public class jogo {
     }
 
     public void mover(){
-    int c = peca.getCurrentColuna();
-    int l = peca.getCurrentLinha();
-    String nome = peca.getNome();
+        int c = peca.getCurrentColuna();
+        int l = peca.getCurrentLinha();
+        String nome = peca.getNome();
 
-    int tempC = peca.getCurrentColuna();
-    int tempL = peca.getCurrentLinha();
+        int tempC = peca.getCurrentColuna();
+        int tempL = peca.getCurrentLinha();
     
-    peca.move(tabuleiro.matriz);
+        peca.move(tabuleiro.matriz);
 
-    c = peca.getCurrentColuna();
-    l = peca.getCurrentLinha();
-    
-    tabuleiro.matriz[c][l] = nome;
-    tabuleiro.matriz[tempC][tempL] = String.valueOf((char)('a' + tempC)) + (tempL + 1);
-    tabuleiro.mostrar();
+        c = peca.getCurrentColuna();
+        l = peca.getCurrentLinha();
+        
+        tabuleiro.matriz[c][l] = nome;
+        tabuleiro.matriz[tempC][tempL] = String.valueOf((char)('a' + tempC)) + (tempL + 1);
+        tabuleiro.mostrar();
 }
 
-    
-
-    
 
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
@@ -53,7 +50,7 @@ public class jogo {
             querMover = sc.nextLine();
 
             switch (querMover) {
-                case "N" -> System.out.print("então tá.");
+                case "N" -> querMover = "N";
 
                 case "S" -> jogo.mover();
 
