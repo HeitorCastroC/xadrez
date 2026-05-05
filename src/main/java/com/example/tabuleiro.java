@@ -1,4 +1,6 @@
 package com.example;
+import com.example.piece;
+
 
 public class tabuleiro{
 public String[][] matriz = new String[8][8];
@@ -6,11 +8,11 @@ public String[][] matriz = new String[8][8];
 
 public tabuleiro(){
         
-		for(int l = 0; l < 8; l++){
-			for(int n = 0; n < 8; n++){ 
-				char letter = (char) (l + 'a');
-				int number = n + 1;
-                matriz[l][n] = letter + "" + number;
+		for(int c = 0; c < 8; c++){
+			for(int l = 0; l < 8; l++){ 
+				char letter = (char) (c + 'a');
+				int number = l + 1;
+                matriz[c][l] = letter + "" + number;
 			}
 		} 
 	}
