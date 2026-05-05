@@ -1,7 +1,4 @@
 package com.example;
-
-import com.example.tabuleiro;
-import com.example.piece;
 import java.util.Scanner;
 
 public class jogo {
