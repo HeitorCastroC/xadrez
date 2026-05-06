@@ -3,7 +3,7 @@ package com.example;
 
 public class cavalo extends piece{
 
-    String nome = "cavalo";
+    String nome = "H";
 
     public String getNome(){
         return nome;
@@ -11,7 +11,19 @@ public class cavalo extends piece{
 
     public cavalo(int currentColuna, int currentLinha) {
         super(currentColuna, currentLinha);
-        
+    }
+
+    @Override
+    public void move(String[][] tabuleiro){
+
+        int newLinha = currentLinha + 3;
+        int newColuna = currentColuna + 1;
+
+        if (newLinha < tabuleiro.length && newColuna < tabuleiro.length) {
+            currentLinha = newLinha;
+            currentColuna = newColuna;
+        }
+        else{ }
     }
 
     
