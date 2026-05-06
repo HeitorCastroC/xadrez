@@ -3,11 +3,11 @@ import java.util.Scanner;
 
 public class jogo {
     public tabuleiro tabuleiro;
-    public piece peca;
+    public cavalo cavalo;
 
     public jogo() {
         tabuleiro = new tabuleiro();
-        peca = new piece(0, 0, "x");
+        cavalo = new cavalo(3,1);
     }
 
     public void comecar() {
@@ -15,17 +15,17 @@ public class jogo {
     }
 
     public void mover(){
-        int c = peca.getCurrentColuna();
-        int l = peca.getCurrentLinha();
-        String nome = peca.getNome();
+        int c = cavalo.getCurrentColuna();
+        int l = cavalo.getCurrentLinha();
+        String nome = cavalo.getNome();
 
-        int tempC = peca.getCurrentColuna();
-        int tempL = peca.getCurrentLinha();
+        int tempC = cavalo.getCurrentColuna();
+        int tempL = cavalo.getCurrentLinha();
     
-        peca.move(tabuleiro.matriz);
+        cavalo.move(tabuleiro.matriz);
 
-        c = peca.getCurrentColuna();
-        l = peca.getCurrentLinha();
+        c = cavalo.getCurrentColuna();
+        l = cavalo.getCurrentLinha();
         
         tabuleiro.matriz[c][l] = nome;
         tabuleiro.matriz[tempC][tempL] = String.valueOf((char)('a' + tempC)) + (tempL + 1);
