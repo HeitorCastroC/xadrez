@@ -1,6 +1,8 @@
 package com.example;
 import java.util.Scanner;
 
+import com.example.pecas.cavalo;
+
 public class jogo {
     public tabuleiro tabuleiro;
     public cavalo cavalo;

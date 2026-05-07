@@ -1,8 +1,8 @@
-package com.example;
+package com.example.pecas;
 
 
 
-public class piece {
+public abstract class piece {
     public int currentColuna;
     public int currentLinha;
     
