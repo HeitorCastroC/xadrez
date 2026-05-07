@@ -27,7 +27,6 @@ java com.example.jogo
  
 Or use Maven/your IDE of choice if you have a `pom.xml` set up.
  
----
  
 ## Cute board
 ```
@@ -40,4 +39,3 @@ Or use Maven/your IDE of choice if you have a `pom.xml` set up.
   g1  g2  g3  g4  g5  g6  g7  g8
   h1  h2  h3  h4  h5  h6  h7  h8  
 ```
-> *"It works on my machine."*

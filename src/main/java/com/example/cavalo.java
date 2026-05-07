@@ -5,6 +5,7 @@ public class cavalo extends piece{
 
     String nome = "H";
 
+    @Override
     public String getNome(){
         return nome;
     }
@@ -14,7 +15,7 @@ public class cavalo extends piece{
     }
 
     @Override
-    public void move(String[][] tabuleiro){
+    public void move(piece[][] tabuleiro){
 
         int newLinha = currentLinha + 3;
         int newColuna = currentColuna + 1;

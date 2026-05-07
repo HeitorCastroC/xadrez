@@ -6,6 +6,9 @@ public class piece {
     public int currentColuna;
     public int currentLinha;
     
+    public String getNome(){
+        return null;
+    }
 
     public int getCurrentColuna(){
         return currentColuna;
@@ -20,7 +23,7 @@ public class piece {
         this.currentLinha  = currentLinha;
     }
 
-    public void move(String[][] tabuleiro){
+    public void move(piece[][] tabuleiro){
         
         int newLinha = currentLinha + 1;
 

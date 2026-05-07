@@ -8,6 +8,7 @@ public class jogo {
     public jogo() {
         tabuleiro = new tabuleiro();
         cavalo = new cavalo(3,1);
+        tabuleiro.matriz[3][1] = cavalo;
     }
 
     public void comecar() {
@@ -15,22 +16,15 @@ public class jogo {
     }
 
     public void mover(){
-        int c = cavalo.getCurrentColuna();
-        int l = cavalo.getCurrentLinha();
-        String nome = cavalo.getNome();
+        int inicialC = cavalo.getCurrentColuna();
+        int inicialL = cavalo.getCurrentLinha();
 
-        int tempC = cavalo.getCurrentColuna();
-        int tempL = cavalo.getCurrentLinha();
-    
         cavalo.move(tabuleiro.matriz);
 
-        c = cavalo.getCurrentColuna();
-        l = cavalo.getCurrentLinha();
-        
-        tabuleiro.matriz[c][l] = nome;
-        tabuleiro.matriz[tempC][tempL] = String.valueOf((char)('a' + tempC)) + (tempL + 1);
+        tabuleiro.matriz[inicialC][inicialL] = null;
+        tabuleiro.matriz[cavalo.getCurrentColuna()][cavalo.getCurrentLinha()] = cavalo;
         tabuleiro.mostrar();
-}
+    }
 
 
     public static void main(String[] args) {
