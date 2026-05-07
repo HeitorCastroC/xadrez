@@ -41,12 +41,15 @@ public class jogo {
             querMover = sc.nextLine();
 
             switch (querMover) {
-                case "N" -> querMover = "N";
-
-                case "S" -> jogo.mover();
-
-                default -> System.out.print("escreva S ou N  " + querMover);
-
+                case "N" : 
+                    querMover = "N";
+                    break;
+                case "S" :
+                    jogo.mover();
+                    break;
+                default :
+                    System.out.print("escreva S ou N  " + querMover);
+                    break;
             }
         }
     }
